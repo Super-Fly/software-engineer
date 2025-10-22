@@ -14,3 +14,17 @@ Articles and information for a Software Engineer and beyond
 - [Vite: The Documentary](https://www.youtube.com/watch?v=bmWQqAKLgT4)
 - [GraphQL: The Documentary](https://www.youtube.com/watch?v=783ccP__No8)
 - [What is Apache Kafka®?](https://www.youtube.com/watch?v=06iRM1Ghr1k)
+
+## Qoutes / Statements / Thoughts
+
+- Data is better than code.
+- Correctness is more important than performance.
+- Deterministic beats heuristic.
+- One hundred lines of simplicity is better than twenty lines of complexity.
+- If your abstractions are leaking, it’s not due to some law of the universe; you just suck at abstracting. Usually, you didn’t specify the abstraction narrowly enough.
+- If you avoid changing a section of code for fear of awakening the demons therein, you are living in fear. If you stay in the comfortable confines of the small section of the code you wrote or know well, you will never write legendary code. All code was written by humans and can be mastered by humans.
+- If there’s clearly a right way to do something and a wrong way, do it the right way. Coding requires incredible discipline.
+- The best way to get the right answer is to try it the wrong way.
+- Practice tells you that things are good or bad; theory tells you why.
+- Not being qualified to solve a problem is no reason not to solve it.
+- If you don’t understand a system you’re using, you don’t control it. If nobody understands the system, the system is in control.
