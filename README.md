@@ -4,6 +4,12 @@ Articles and information for a Software Engineer and beyond
 
 ## Articles
 - [Programming Advice to My Younger Self](https://mbuffett.com/posts/programming-advice-younger-self/)
+  - Spending time sharpening the axe (IDE, tools, OS) is almost always worth it
+  - If you can’t easily explain why something is difficult, then it’s incidental complexity, which is probably worth addressing 
+  - Try to solve bugs one layer deeper
+  - Make debugging easier
+  - Shipping cadence matters a lot. Think hard about what will get you shipping quickly and often
+  - If you (or your team) are shooting yourselves in the foot constantly, fix the gun
 - [How to ask good questions](https://jvns.ca/blog/good-questions/)
 
 
