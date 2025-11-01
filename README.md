@@ -12,6 +12,9 @@ Articles and information for a Software Engineer and beyond
   - If you (or your team) are shooting yourselves in the foot constantly, fix the gun
 - [How to ask good questions](https://jvns.ca/blog/good-questions/)
 
+## Tech Articles
+- [JavaScript NaN](https://pzarycki.com/en/posts/js-nan/)
+
 
 ## Videos
 - [React.js: The Documentary](https://www.youtube.com/watch?v=8pDqJVdNa44)
