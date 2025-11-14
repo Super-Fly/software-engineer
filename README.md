@@ -11,6 +11,11 @@ Articles and information for a Software Engineer and beyond
   - Shipping cadence matters a lot. Think hard about what will get you shipping quickly and often
   - If you (or your team) are shooting yourselves in the foot constantly, fix the gun
 - [How to ask good questions](https://jvns.ca/blog/good-questions/)
+  - Asking bad questions is ok
+  - What’s a good question?
+  - Be willing to say what you don’t understand
+  - Identify terms you don’t understand
+  - Questions can be a huge contribution
 
 ## Tech Articles
 - [JavaScript NaN](https://pzarycki.com/en/posts/js-nan/)
